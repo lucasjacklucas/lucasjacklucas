@@ -1,0 +1,51 @@
+dataset,data_seed,n,K,structure,factor_cor,loadings,format,missing,description
+1,1010,50,3,one_factor,0,equal_strong,continuous,0,one factor; equal strong loadings; tiny sample
+2,1020,200,5,one_factor,0,equal_strong,continuous,0,one factor; equal strong loadings
+3,1030,500,8,one_factor,0,equal_strong,continuous,0,one factor; equal strong loadings
+4,1040,1000,12,one_factor,0,equal_strong,continuous,0,one factor; equal strong loadings; large
+5,1050,100,15,one_factor,0,equal_strong,continuous,0,one factor; equal strong loadings; many items
+6,1060,300,4,one_factor,0,equal_strong,continuous,0,one factor; equal strong loadings
+7,1070,100,4,one_factor,0,equal_moderate,continuous,0,one factor; equal moderate loadings
+8,1080,300,6,one_factor,0,equal_moderate,continuous,0,one factor; equal moderate loadings
+9,1090,800,10,one_factor,0,equal_moderate,continuous,0,one factor; equal moderate loadings
+10,1100,60,8,one_factor,0,equal_moderate,continuous,0,one factor; equal moderate loadings; small sample
+11,1110,150,5,one_factor,0,varied,continuous,0,one factor; loadings from strong to weak
+12,1120,400,8,one_factor,0,varied,continuous,0,one factor; loadings from strong to weak
+13,1130,1000,6,one_factor,0,varied,continuous,0,one factor; loadings from strong to weak
+14,1140,80,10,one_factor,0,varied,continuous,0,one factor; loadings from strong to weak; small sample
+15,1150,250,14,one_factor,0,varied,continuous,0,one factor; loadings from strong to weak; many items
+16,1160,500,3,one_factor,0,varied,continuous,0,one factor; loadings from strong to weak; three items
+17,1170,200,6,one_factor,0,weak,continuous,0,one factor; weak loadings
+18,1180,600,8,one_factor,0,weak,continuous,0,one factor; weak loadings
+19,1190,100,4,one_factor,0,weak,continuous,0,one factor; weak loadings
+20,1200,300,5,one_factor,0,none,continuous,0,no structure (independent items)
+21,1210,100,8,one_factor,0,none,continuous,0,no structure (independent items)
+22,1220,150,6,one_factor,0,mixed_sign,continuous,0,one factor; every third item reverse-coded
+23,1230,400,9,one_factor,0,mixed_sign,continuous,0,one factor; every third item reverse-coded
+24,1240,1000,5,one_factor,0,mixed_sign,continuous,0,one factor; every third item reverse-coded
+25,1250,80,7,one_factor,0,mixed_sign,continuous,0,one factor; every third item reverse-coded; small sample
+26,1260,300,12,one_factor,0,mixed_sign,continuous,0,one factor; every third item reverse-coded; many items
+27,1270,200,6,one_factor,0,first_negative,continuous,0,one factor; first item reverse-coded; alternating signs
+28,1280,500,8,one_factor,0,first_negative,continuous,0,one factor; first item reverse-coded; alternating signs
+29,1290,100,4,one_factor,0,first_negative,continuous,0,one factor; first item reverse-coded; alternating signs
+30,1300,300,6,one_factor,0,weak_first_item,continuous,0,one factor; mixed signs; first item almost unrelated
+31,1310,800,8,one_factor,0,weak_first_item,continuous,0,one factor; mixed signs; first item almost unrelated
+32,1320,300,5,one_factor,0,one_dominant,continuous,0,one factor; one item almost a perfect measure
+33,1330,100,6,one_factor,0,one_dominant,continuous,0,one factor; one item almost a perfect measure
+34,1340,300,6,two_factor,0.7,equal_strong,continuous,0,two factors correlated 0.7
+35,1350,600,8,two_factor,0.7,varied,continuous,0,two factors correlated 0.7; varied loadings
+36,1360,300,6,two_factor,0.3,equal_strong,continuous,0,two factors correlated 0.3
+37,1370,400,8,two_factor,0,equal_strong,continuous,0,two uncorrelated factors
+38,1380,300,6,one_factor,0,equal_moderate,likert5,0,one factor; five-point items
+39,1390,500,8,one_factor,0,mixed_sign,likert5,0,one factor; five-point items; reverse-coded items
+40,1400,150,5,one_factor,0,varied,likert5,0,one factor; five-point items; varied loadings
+41,1410,400,8,one_factor,0,equal_strong,binary,0,one factor; yes/no items
+42,1420,300,6,one_factor,0,mixed_sign,binary,0,one factor; yes/no items; reverse-coded items
+43,1430,300,6,one_factor,0,varied,skewed,0,one factor; strongly right-skewed items
+44,1440,200,5,one_factor,0,equal_strong,skewed,0,one factor; strongly right-skewed items
+45,1450,500,7,one_factor,0,varied,integer100,0,one factor; 0-100 thermometer-style items
+46,1460,300,6,one_factor,0,equal_strong,continuous,0.1,one factor; 10% missing at random
+47,1470,400,8,one_factor,0,mixed_sign,continuous,0.25,one factor; reverse-coded items; 25% missing
+48,1480,200,10,one_factor,0,varied,likert5,0.3,one factor; five-point items; 30% missing
+49,1490,2000,10,one_factor,0,equal_moderate,continuous,0,one factor; very large sample
+50,1500,40,3,one_factor,0,varied,continuous,0,one factor; three items; very small sample
